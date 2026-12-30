@@ -1,70 +1,49 @@
+import { useEffect, useRef, useState } from 'react';
 import { Container } from '../components/Container';
 import { ButtonLink } from '../components/ButtonLink';
-import { restaurant } from '../data/restaurant';
 import { HeroPlateShowcase } from '../components/HeroPlateShowcase';
+import { restaurant } from '../data/restaurant';
+import { menuGroups, formatVnd } from '../data/menu';
+
+const dishes = menuGroups.find(group => group.id === 'mon-nong').items;
 
 export function HeroSection({ heroRef }) {
+  const [dish, setDish] = useState(dishes[0]);
+  const choiceRef = useRef(null);
+  const [showCaption, setShowCaption] = useState(false);
+
+  useEffect(() => {
+    if (!('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setShowCaption(entry.intersectionRatio < 1);
+    }, { threshold: 1, rootMargin: '-80px 0px 0px' });
+    observer.observe(choiceRef.current);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section id="hero" ref={heroRef} className="hero-section section-padding">
+    <section id="hero" className="hero-section section-padding">
       <Container className="hero-section__container">
-        {/* Left Column (Desktop) / Ordered Elements (Mobile) */}
         <div className="hero-section__content">
-          {/* 1. Eyebrow */}
-          <div className="hero-section__eyebrow-wrap">
-            <span className="hero-section__eyebrow">Điểm Tâm Sáng Long Phước</span>
-          </div>
-
-          {/* 2. Main Title */}
-          <h1 className="hero-section__title">
-            Bánh cuốn nóng &amp; món ngon buổi sáng
-          </h1>
-
-          {/* 3. Opening Hours */}
-          <div className="hero-section__hours">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="10" />
-              <polyline points="12 6 12 12 16 14" />
-            </svg>
-            <span>Mở cửa: <strong>{restaurant.openingHoursDisplay}</strong></span>
-          </div>
-
-          {/* 4. Primary CTA (Desktop and Mobile order) */}
-          <div className="hero-section__cta-primary">
-            <ButtonLink
-              href={restaurant.phoneHref}
-              variant="primary"
-              size="lg"
-              className="btn--full-mobile"
-              ariaLabel={`Gọi đặt món: ${restaurant.phoneDisplay}`}
-            >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-              <span>Gọi đặt món — {restaurant.phoneDisplay}</span>
+          <p className="hero-section__hours">Hằng ngày <strong>{restaurant.openingHoursDisplay}</strong></p>
+          <h1 className="hero-section__title">Bánh cuốn nóng &amp; món ngon buổi sáng</h1>
+          <p ref={choiceRef} className="hero-section__choice" aria-live="polite" aria-atomic="true">
+            {dish.name} <strong>{formatVnd(dish.price)}</strong>
+          </p>
+          <a className="hero-section__address" href={restaurant.mapUrl} target="_blank" rel="noopener noreferrer">
+            {restaurant.address.short}
+          </a>
+          <div ref={heroRef} className="hero-section__actions">
+            <ButtonLink href={restaurant.phoneHref} ariaLabel={`Gọi đặt món ${restaurant.phoneDisplay}`}>
+              Gọi {restaurant.phoneDisplay}
             </ButtonLink>
-          </div>
-
-          {/* Desktop Secondary CTA */}
-          <div className="hero-section__cta-desktop-secondary">
-            <ButtonLink href="#thuc-don" variant="secondary" size="md">
-              Xem thực đơn ↓
-            </ButtonLink>
+            {restaurant.zaloUrl && <ButtonLink href={restaurant.zaloUrl} variant="secondary">Zalo</ButtonLink>}
+            <ButtonLink href="#thuc-don" variant="secondary">Xem thực đơn</ButtonLink>
+            <ButtonLink href={restaurant.mapUrl} variant="ghost">Chỉ đường</ButtonLink>
           </div>
         </div>
-
-        {/* Right Column (Desktop) / Interactive Plate Showcase (Mobile) */}
-        <div className="hero-section__media">
-          <HeroPlateShowcase />
-
-          {/* 6. Mobile Secondary CTA (placed right below the showcase) */}
-          <div className="hero-section__cta-mobile-secondary">
-            <ButtonLink href="#thuc-don" variant="secondary" size="md" className="btn--full">
-              Xem thực đơn ↓
-            </ButtonLink>
-          </div>
-        </div>
+        <HeroPlateShowcase dishes={dishes} activeDish={dish} onSelect={setDish} showCaption={showCaption} />
       </Container>
     </section>
   );
 }
-

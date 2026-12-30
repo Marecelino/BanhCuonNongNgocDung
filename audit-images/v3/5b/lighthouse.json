@@ -1,0 +1,136 @@
+[
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        19.032999999821186,
+        32.80499999970198
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "Low",
+        4713,
+        26.447999998927116,
+        35.01400000229478
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "Low",
+        5976,
+        26.657999999821186,
+        35.114000000059605
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "Low",
+        4255,
+        28.337000001221895,
+        35.408999998122454
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-Cgr3G_Aa.js",
+        284363,
+        82404
+      ]
+    ],
+    "path": "/",
+    "i": 1,
+    "performance": 96,
+    "lcp": 2637.7073999999993,
+    "cls": 0.0002007725605575768,
+    "tbt": 6.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        66.50900000333786,
+        70.70300000160933
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi.webp",
+        "Low",
+        45310,
+        164.53300000354648,
+        170.01000000163913
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-720.webp",
+        "Low",
+        32690,
+        164.8180000036955,
+        172.40600000321865
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-720.webp",
+        "Low",
+        46868,
+        164.94600000232458,
+        172.1660000011325
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-Cgr3G_Aa.js",
+        284363,
+        82404
+      ]
+    ],
+    "path": "/thuc-don/",
+    "i": 1,
+    "performance": 93,
+    "lcp": 2920.7856999999995,
+    "cls": 0,
+    "tbt": 18.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-720.webp",
+        "High",
+        37576,
+        49.02300000190735,
+        53.1739999987185
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        140.10200000181794,
+        147.31300000101328
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        140.33599999919534,
+        147.94500000029802
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-Cgr3G_Aa.js",
+        284363,
+        82404
+      ]
+    ],
+    "path": "/tin-tuc/huong-dan-dat-banh-cuon-ky-long-phuoc/",
+    "i": 1,
+    "performance": 95,
+    "lcp": 2634.4098999999997,
+    "cls": 0.001531695933944536,
+    "tbt": 14.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  }
+]

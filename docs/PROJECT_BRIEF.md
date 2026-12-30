@@ -2,7 +2,7 @@
 
 ## 1. Project goal
 
-Build a lightweight, mobile-first, single-page website for **Bánh Cuốn Nóng Ngọc Dung**, a Vietnamese breakfast shop. The website should help a hungry visitor quickly:
+Build a lightweight, mobile-first, static website for **Bánh Cuốn Nóng Ngọc Dung**, a Vietnamese breakfast shop. The website should help a hungry visitor quickly:
 
 1. Understand what the shop sells.
 2. Read exact menu names and prices.
@@ -27,6 +27,8 @@ Build a lightweight, mobile-first, single-page website for **Bánh Cuốn Nóng 
 | Bán theo ký | Bánh cuốn ký | 60.000đ | 1 ký |
 | Bán theo ký | Bánh ướt ký | 50.000đ | 1 ký |
 | Món thêm | Chả thêm | 3.000đ | 1 miếng |
+| Món thêm | Chả lụa | 90.000đ | 1 cây (nửa ký) |
+| Món thêm | Chả Quế Chiên | 90.000đ | 1 cây (nửa ký) |
 
 Do not infer quantity, serving size, toppings, ingredients, or bundle details not stated by the owner.
 
@@ -40,28 +42,16 @@ Do not infer quantity, serving size, toppings, ingredients, or bundle details no
   - Country: `VN`
 - Phone display: `0388 506 360`
 - Phone link: `tel:0388506360`
-- Opening time range supplied by the owner: `05:00–10:30` (5:00 AM to 10:30 AM). Days of operation have not been specified; do not imply that the shop opens every day.
+- Open daily 05:00–10:30. The owner confirmed on 2026-12-30 that orders are accepted before 05:00. Confirm collection time with the shop.
 - Owner-provided Google Maps link: `https://maps.app.goo.gl/RoiN2qYnvUcMYCFQ6`
-- **Important Google Maps listing discrepancy**:
-  - The existing Google Maps listing currently shows an outdated address: `315, đường Lã Xuân Oai, phường Long Phước, Thành phố Hồ Chí Minh`.
-  - The confirmed physical address of the restaurant is **353D**, not 315.
-  - **Rules**:
-    - Never display 315 as the current physical address anywhere on the website.
-    - Do not overwrite the confirmed 353D address with the outdated Maps listing address.
-    - Do not create a duplicate or second business listing.
-    - Record 315 only as historical/stale listing metadata.
-    - Retain the supplied Maps URL and embedded iframe temporarily, pending owner verification of the map pin and location.
-    - Do not generate a fabricated replacement iframe URL.
-  - **Pending Owner Action**: The restaurant owner must update the Google Business Profile address from 315 to 353D and verify the map pin location. Once verified, update the website's map data with the confirmed URLs.
-- Proposed Zalo link: `https://zalo.me/0388506360` — verify that the number is registered and the link opens the intended business account before production.
+- Owner confirmed the Maps and Zalo destinations on 2026-12-30. Zalo: https://zalo.me/0388506360
 
 ## 5. Missing facts — must not be invented
 
 - Logo / official brand artwork (the brand name itself is confirmed; use a typographic wordmark temporarily).
-- Days of operation / weekly schedule (confirmed hours are 05:00–10:30, but days remain unspecified).
 - Facebook page URL.
 - Geographic coordinates (latitude/longitude) must not be fabricated; add only after validating actual business storefront pin.
-- Whether the shop offers pickup/delivery, shipping, table seating, or pre-orders.
+- Whether the shop offers delivery, shipping, or table seating.
 - Real photos of dishes, shop front, preparation area, and dining space. Temporary local placeholders are included and must be replaced before launch.
 - Any awards, years of operation, customer reviews, special ingredients, or quality claims.
 

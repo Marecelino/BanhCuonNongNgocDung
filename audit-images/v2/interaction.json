@@ -1,0 +1,99 @@
+{
+  "inp": [
+    {
+      "url": "http://127.0.0.1:4381",
+      "values": [
+        16,
+        40,
+        48,
+        64
+      ],
+      "count": 6
+    },
+    {
+      "url": "http://127.0.0.1:4381",
+      "values": [
+        16,
+        48
+      ],
+      "count": 6
+    },
+    {
+      "url": "http://127.0.0.1:4381",
+      "values": [
+        16,
+        48,
+        64
+      ],
+      "count": 6
+    },
+    {
+      "url": "https://banh-cuon-nong-ngoc-dung.vercel.app",
+      "values": [
+        16,
+        64
+      ],
+      "count": 6
+    }
+  ],
+  "dock": [
+    [
+      "summary",
+      [
+        1018,
+        "Gọi",
+        "Zalo",
+        "Chỉ đường"
+      ]
+    ],
+    [
+      "precontact",
+      [
+        3734,
+        "Gọi 0388 506 360",
+        "Thực đơn & Bảng giá →",
+        "Bánh cuốn ký →"
+      ]
+    ],
+    [
+      "contact",
+      [
+        4478,
+        "Gọi 0388 506 360",
+        "Nhắn Zalo ↗",
+        "Chỉ đường ↗"
+      ]
+    ],
+    [
+      "footer",
+      [
+        6402,
+        "Trang chủ",
+        "Thực đơn",
+        "Bánh cuốn ký",
+        "Liên hệ",
+        "Tin tức",
+        "0388 506 360",
+        "Chat Zalo chính thức ↗",
+        "353D, đường Lã Xuân Oai, phường Long Phước, Thành phố Hồ Chí Minh ↗",
+        "Gọi",
+        "Zalo",
+        "Chỉ đường"
+      ]
+    ]
+  ],
+  "focus": [],
+  "gallery": [],
+  "nojs": [
+    {
+      "url": "https://banh-cuon-nong-ngoc-dung.vercel.app",
+      "h1": 0,
+      "images": 0
+    },
+    {
+      "url": "http://127.0.0.1:4381",
+      "h1": 1,
+      "images": 16
+    }
+  ]
+}

@@ -1,57 +1,81 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { Container } from '../components/Container';
 import { ButtonLink } from '../components/ButtonLink';
 import { restaurant } from '../data/restaurant';
+import { primaryNavItems } from '../data/siteConfig';
 
-export function SiteHeader() {
+function isNavItemActive(currentPath, itemHref) {
+  if (!currentPath) return false;
+  if (currentPath === itemHref) return true;
+  if (itemHref === '/tin-tuc/' && currentPath.startsWith('/tin-tuc/')) return true;
+  return false;
+}
+
+export function SiteHeader({ currentPath = '/' }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  // Close drawer on Escape key press
+  const toggle = useRef(null);
+  const drawer = useRef(null);
+
+  function closeMenu() {
+    setIsMenuOpen(false);
+    toggle.current?.focus();
+  }
+
   useEffect(() => {
-    function handleKeyDown(e) {
-      if (e.key === 'Escape' && isMenuOpen) {
-        setIsMenuOpen(false);
+    if (!isMenuOpen) return;
+    const desktop = window.matchMedia('(min-width: 1024px)');
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const links = drawer.current.querySelectorAll('a');
+    const last = links[links.length - 1];
+    links[0]?.focus();
+    function onKey(event) {
+      if (event.key === 'Escape') closeMenu();
+      if (event.key !== 'Tab') return;
+      if (event.shiftKey && document.activeElement === toggle.current) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        toggle.current.focus();
       }
     }
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isMenuOpen]);
-
-  // Lock body scroll when mobile drawer is open
-  useEffect(() => {
-    if (isMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
+    desktop.addEventListener('change', closeMenu);
+    window.addEventListener('keydown', onKey);
     return () => {
-      document.body.style.overflow = '';
+      desktop.removeEventListener('change', closeMenu);
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = previousOverflow;
     };
   }, [isMenuOpen]);
-
-  const closeMenu = () => setIsMenuOpen(false);
 
   return (
     <header className="site-header">
       <Container className="site-header__container">
         {/* Brand Wordmark */}
-        <a href="#" className="site-header__brand" onClick={closeMenu}>
+        <a href="/" className="site-header__brand">
           <span className="site-header__brand-title">{restaurant.name}</span>
           <span className="site-header__brand-tag">Món ngon ăn sáng</span>
         </a>
 
-        {/* Desktop Navigation */}
+        {/* Desktop Navigation (DLN™ Strategic URLs) */}
         <nav className="site-header__nav-desktop" aria-label="Điều hướng chính">
           <ul className="site-header__nav-list">
-            <li>
-              <a href="#thuc-don" className="site-header__nav-link">Thực đơn</a>
-            </li>
-            <li>
-              <a href="#hinh-anh" className="site-header__nav-link">Hình ảnh</a>
-            </li>
-            <li>
-              <a href="#lien-he" className="site-header__nav-link">Liên hệ</a>
-            </li>
+            {primaryNavItems.map((item) => {
+              const active = isNavItemActive(currentPath, item.href);
+              return (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className={`site-header__nav-link ${active ? 'site-header__nav-link--active' : ''}`.trim()}
+                    aria-current={currentPath === item.href ? 'page' : undefined}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
           </ul>
         </nav>
 
@@ -70,13 +94,14 @@ export function SiteHeader() {
           </ButtonLink>
         </div>
 
-        {/* Mobile Hamburger Toggle */}
+        {/* Mobile / Tablet Hamburger Toggle */}
         <button
+          ref={toggle}
           type="button"
           className="site-header__toggle"
           aria-expanded={isMenuOpen}
           aria-controls="mobile-nav-drawer"
-          aria-label={isMenuOpen ? "Đóng thực đơn điều hướng" : "Mở thực đơn điều hướng"}
+          aria-label={isMenuOpen ? 'Đóng thực đơn điều hướng' : 'Mở thực đơn điều hướng'}
           onClick={() => setIsMenuOpen(!isMenuOpen)}
         >
           <span className="site-header__toggle-box" aria-hidden="true">
@@ -85,8 +110,10 @@ export function SiteHeader() {
         </button>
       </Container>
 
-      {/* Mobile Drawer */}
+      {/* Mobile / Tablet Drawer */}
       <div
+        ref={drawer}
+        inert={!isMenuOpen}
         id="mobile-nav-drawer"
         className={`site-header__drawer ${isMenuOpen ? 'site-header__drawer--open' : ''}`}
         aria-hidden={!isMenuOpen}
@@ -94,20 +121,30 @@ export function SiteHeader() {
         <nav className="site-header__drawer-nav" aria-label="Điều hướng di động">
           <ul className="site-header__drawer-list">
             <li>
-              <a href="#thuc-don" className="site-header__drawer-link" onClick={closeMenu}>
-                Thực đơn
+              <a
+                href="/"
+                className={`site-header__drawer-link ${currentPath === '/' ? 'site-header__drawer-link--active' : ''}`.trim()}
+                aria-current={currentPath === '/' ? 'page' : undefined}
+                onClick={closeMenu}
+              >
+                Trang chủ
               </a>
             </li>
-            <li>
-              <a href="#hinh-anh" className="site-header__drawer-link" onClick={closeMenu}>
-                Hình ảnh
-              </a>
-            </li>
-            <li>
-              <a href="#lien-he" className="site-header__drawer-link" onClick={closeMenu}>
-                Giờ mở cửa & Liên hệ
-              </a>
-            </li>
+            {primaryNavItems.map((item) => {
+              const active = isNavItemActive(currentPath, item.href);
+              return (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    className={`site-header__drawer-link ${active ? 'site-header__drawer-link--active' : ''}`.trim()}
+                    aria-current={currentPath === item.href ? 'page' : undefined}
+                    onClick={closeMenu}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
           </ul>
 
           <div className="site-header__drawer-cta">
@@ -118,7 +155,7 @@ export function SiteHeader() {
               className="btn--full"
               onClick={closeMenu}
             >
-              Gọi đặt món ({restaurant.phoneDisplay})
+              Gọi {restaurant.phoneDisplay}
             </ButtonLink>
           </div>
         </nav>
@@ -126,4 +163,3 @@ export function SiteHeader() {
     </header>
   );
 }
-

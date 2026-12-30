@@ -1,5 +1,6 @@
 import { Container } from '../components/Container';
 import { restaurant } from '../data/restaurant';
+import { primaryNavItems } from '../data/siteConfig';
 
 export function SiteFooter() {
   return (
@@ -12,11 +13,29 @@ export function SiteFooter() {
           </p>
         </div>
 
+        <nav className="site-footer__nav-block" aria-label="Liên kết nhanh">
+          <span className="site-footer__label">Khám phá nhanh</span>
+          <ul className="site-footer__nav-list">
+            <li>
+              <a href="/" className="site-footer__link">Trang chủ</a>
+            </li>
+            {primaryNavItems.map((item) => (
+              <li key={item.href}>
+                <a href={item.href} className="site-footer__link">
+                  {item.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         <div className="site-footer__info-block">
           <div className="site-footer__item">
             <span className="site-footer__label">Giờ phục vụ</span>
             <span className="site-footer__value">Mở cửa: {restaurant.openingHoursDisplay}</span>
-                        <span className="site-footer__value">Tất cả các ngày trong tuần</span>
+            {restaurant.openingDays && (
+              <span className="site-footer__value">{restaurant.openingDays}</span>
+            )}
           </div>
 
           <div className="site-footer__item">
@@ -24,6 +43,16 @@ export function SiteFooter() {
             <a href={restaurant.phoneHref} className="site-footer__link">
               {restaurant.phoneDisplay}
             </a>
+            {restaurant.zaloUrl && (
+              <a
+                href={restaurant.zaloUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="site-footer__link site-footer__link--map"
+              >
+                Chat Zalo chính thức&nbsp;↗
+              </a>
+            )}
           </div>
 
           <div className="site-footer__item">
@@ -35,7 +64,7 @@ export function SiteFooter() {
               className="site-footer__link site-footer__link--map"
               aria-label="Mở địa chỉ trên Google Maps"
             >
-              {restaurant.address.formatted} ↗
+              {restaurant.address.formatted}&nbsp;↗
             </a>
           </div>
         </div>

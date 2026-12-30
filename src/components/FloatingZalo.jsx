@@ -19,10 +19,7 @@ export function FloatingZalo({
     >
       <img
         src="/icons/zalo.png"
-        onError={(e) => {
-          e.currentTarget.onerror = null;
-          e.currentTarget.src = 'https://img.icons8.com/color/48/zalo.png';
-        }}
+        loading="lazy"
         width="48"
         height="48"
         alt=""

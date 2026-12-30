@@ -1,9 +1,4 @@
-// Data model for menu items and pricing
-// Confirmed owner data: 7 items (PROJECT_BRIEF.md) + 2 unconfirmed additions (Chả lụa, Chả Quế Chiên)
-// TODO: owner must confirm whether Chả lụa and Chả Quế Chiên belong in the menu
-// TODO: owner must confirm whether "Topping thêm" or "Chả thêm" is the correct name for id=cha-them
-// All food images are owner-supplied photos (WebP + PNG fallback)
-
+// Menu confirmed by the owner on 2026-12-30.
 export const menuGroups = [
   {
     id: "mon-nong",
@@ -17,7 +12,8 @@ export const menuGroups = [
         badge: "Tráng mới nóng",
         image: "/images/menu/banh-cuon-nong.webp",
         imageThumb: "/images/menu/banh-cuon-nong-thumb.webp",
-        imageFallback: "/images/menu/banh-cuon-nong.png",
+        imageMini: "/images/menu/banh-cuon-nong-mini.webp",
+        imageFallback: "/images/menu/banh-cuon-nong.jpg",
         imageAlt: "Đĩa bánh cuốn nóng tráng tại chỗ kèm chả lụa, nem rán, chả nướng và hành phi",
         imagePosition: "center",
         imageStatus: "owner-photo",
@@ -30,7 +26,8 @@ export const menuGroups = [
         badge: "Nướng than hoa",
         image: "/images/menu/bun-cha-ha-noi.webp",
         imageThumb: "/images/menu/bun-cha-ha-noi-thumb.webp",
-        imageFallback: "/images/menu/bun-cha-ha-noi.png",
+        imageMini: "/images/menu/bun-cha-ha-noi-mini.webp",
+        imageFallback: "/images/menu/bun-cha-ha-noi.jpg",
         imageAlt: "Mẹt bún chả Hà Nội truyền thống gồm chả nướng thơm lừng, bát nước mắm chua ngọt và bún tươi",
         imagePosition: "center",
         imageStatus: "owner-photo",
@@ -43,7 +40,8 @@ export const menuGroups = [
         badge: "Nước dùng ngọt thanh",
         image: "/images/menu/bun-moc-cha-cu-cai-trang.webp",
         imageThumb: "/images/menu/bun-moc-cha-cu-cai-trang-thumb.webp",
-        imageFallback: "/images/menu/bun-moc-cha-cu-cai-trang.png",
+        imageMini: "/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        imageFallback: "/images/menu/bun-moc-cha-cu-cai-trang.jpg",
         imageAlt: "Tô bún mọc chả củ cải trắng nóng hổi với mọc viên giòn dai, chả lụa và nước dùng ngọt thanh",
         imagePosition: "center",
         imageStatus: "owner-photo",
@@ -56,7 +54,8 @@ export const menuGroups = [
         badge: "Tô đặc biệt",
         image: "/images/menu/bun-moc-suon-non.webp",
         imageThumb: "/images/menu/bun-moc-suon-non-thumb.webp",
-        imageFallback: "/images/menu/bun-moc-suon-non.png",
+        imageMini: "/images/menu/bun-moc-suon-non-mini.webp",
+        imageFallback: "/images/menu/bun-moc-suon-non.jpg",
         imageAlt: "Tô bún mọc sườn non đặc biệt ninh mềm béo ngậy kèm mọc giòn ngọt và hành hoa",
         imagePosition: "center",
         imageStatus: "owner-photo",
@@ -70,7 +69,7 @@ export const menuGroups = [
     badge: "Đặt trước theo ký",
     categoryImage: "/images/menu/banh-cuon-ky.webp",
     categoryImageThumb: "/images/menu/banh-cuon-ky-thumb.webp",
-    categoryImageFallback: "/images/menu/banh-cuon-ky.png",
+    categoryImageFallback: "/images/menu/banh-cuon-ky.jpg",
     categoryImageAlt: "Bánh cuốn ký tráng mới nóng mỗi sáng đóng gói tiện lợi theo yêu cầu",
     categoryImageStatus: "owner-photo",
     items: [
@@ -81,7 +80,7 @@ export const menuGroups = [
         unit: "1 ký",
         image: "/images/menu/banh-cuon-ky.webp",
         imageThumb: "/images/menu/banh-cuon-ky-thumb.webp",
-        imageFallback: "/images/menu/banh-cuon-ky.png",
+        imageFallback: "/images/menu/banh-cuon-ky.jpg",
         imageAlt: "Bánh cuốn ký tráng mới nóng mỗi sáng",
         imagePosition: "center",
         imageStatus: "owner-photo",
@@ -104,32 +103,30 @@ export const menuGroups = [
     id: "mon-them",
     title: "Món thêm",
     badge: "Ăn kèm nóng hổi",
-    // TODO: owner must confirm item names, prices, and whether Chả lụa / Chả Quế Chiên belong here
     items: [
       {
         id: "cha-them",
-        // TODO: confirm display name — PROJECT_BRIEF.md says "Chả thêm"; current value is "Topping thêm"
-        name: "Topping thêm",
+        name: "Chả thêm",
         price: 3000,
         unit: "1 miếng",
       },
-      {
-        // TODO: unconfirmed addition — verify with owner before launch
-        id: "cha-lua",
-        name: "Chả lụa",
-        price: 90000,
-        unit: "1 cây (nửa ký)",
-      },
-      {
-        // TODO: unconfirmed addition — verify with owner before launch
-        id: "cha-que",
-        name: "Chả Quế Chiên",
-        price: 90000,
-        unit: "1 cây (nửa ký)",
-      },
+      { id: "cha-lua", name: "Chả lụa", price: 90000, unit: "1 cây (nửa ký)" },
+      { id: "cha-que", name: "Chả Quế Chiên", price: 90000, unit: "1 cây (nửa ký)" },
     ],
   },
 ];
+
+export const heroSizes = '(max-width: 767px) calc(100vw - 32px), (max-width: 1199px) 46vw, 552px';
+export const dishSizes = '(max-width: 639px) calc(100vw - 64px), (max-width: 1023px) 44vw, 280px';
+export const coverSizes = '(max-width: 879px) calc(100vw - 32px), 840px';
+
+// Food photos use the same local size variants on cards and detail pages.
+export function foodSrcSet(src, thumb) {
+  if (!thumb || !src) return src;
+  if (src === '/images/menu/bun-cha-ha-noi.webp') return src; // original is 474px wide
+  const medium = src.replace('.webp', '-720.webp');
+  return `${thumb} 480w, ${medium} 720w, ${src} 1200w`;
+}
 
 export function formatVnd(amount) {
   return `${new Intl.NumberFormat("vi-VN").format(amount)}đ`;

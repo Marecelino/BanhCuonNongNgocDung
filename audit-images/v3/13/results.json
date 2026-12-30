@@ -1,0 +1,202 @@
+{
+  "/": [
+    200,
+    "Bánh Cuốn Nóng Ngọc Dung — 353D Lã Xuân Oai, Long Phước",
+    false,
+    0
+  ],
+  "/thuc-don/": [
+    200,
+    "Thực đơn &amp; Bảng giá | Bánh Cuốn Nóng Ngọc Dung",
+    false,
+    0
+  ],
+  "/banh-cuon-ky/": [
+    200,
+    "Bánh cuốn &amp; Bánh ướt ký | Ngọc Dung Long Phước",
+    false,
+    0
+  ],
+  "/tin-tuc/": [
+    200,
+    "Tin tức &amp; Cập nhật | Bánh Cuốn Nóng Ngọc Dung",
+    false,
+    0
+  ],
+  "/lien-he/": [
+    200,
+    "Liên hệ &amp; Chỉ đường | Bánh Cuốn Nóng Ngọc Dung",
+    false,
+    0
+  ],
+  "/tin-tuc/huong-dan-dat-banh-cuon-ky-long-phuoc/": [
+    200,
+    "Mẫu tin nhắn đặt bánh cuốn ký qua Zalo | Ngọc Dung",
+    false,
+    0
+  ],
+  "/tin-tuc/so-sanh-bun-moc-cu-cai-va-suon-non/": [
+    200,
+    "Bún mọc củ cải hay sườn non? So sánh hai tô | Ngọc Dung",
+    false,
+    0
+  ],
+  "/tin-tuc/thuc-don-4-mon-nong-ngoc-dung/": [
+    200,
+    "Chọn món sáng ở Long Phước theo khẩu vị | Ngọc Dung",
+    false,
+    0
+  ],
+  "/missing/": [
+    404,
+    "Không tìm thấy trang | Bánh Cuốn Nóng Ngọc Dung",
+    true,
+    0
+  ],
+  "/sitemap.xml": [
+    200,
+    null,
+    false,
+    8
+  ],
+  "home": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      716
+    ],
+    "y": 0,
+    "dock": false,
+    "width": 320
+  },
+  "drawer": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      716
+    ],
+    "y": 0,
+    "dock": false,
+    "width": 320
+  },
+  "switch": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      716
+    ],
+    "y": 351,
+    "dock": true,
+    "width": 320
+  },
+  "end": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      716
+    ],
+    "y": 6130,
+    "dock": true,
+    "width": 320
+  },
+  "cta": {
+    "lcp": [
+      "menu-dish-card__image",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      100
+    ],
+    "y": 3249,
+    "dock": true,
+    "width": 320
+  },
+  "tablet": {
+    "lcp": [
+      "menu-dish-card__image",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      100
+    ],
+    "y": 1812,
+    "dock": true,
+    "width": 768
+  },
+  "brand": {
+    "y": 0,
+    "dock": false,
+    "width": 768
+  },
+  "mobile0": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      80
+    ],
+    "y": 0,
+    "dock": false,
+    "width": 390
+  },
+  "precontact": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      80
+    ],
+    "y": 3734,
+    "dock": true,
+    "width": 390
+  },
+  "contact": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      80
+    ],
+    "y": 4546,
+    "dock": false,
+    "width": 390
+  },
+  "mobile1": {
+    "lcp": [
+      "menu-dish-card__image",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      64
+    ],
+    "y": 0,
+    "dock": false,
+    "width": 390
+  },
+  "mobile2": {
+    "lcp": [
+      "article-header__cover-img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-ky-thumb.webp",
+      88
+    ],
+    "y": 0,
+    "dock": false,
+    "width": 390
+  },
+  "kilo": {
+    "lcp": [
+      "hero-showcase__img",
+      "http://127.0.0.1:4395/images/menu/banh-cuon-nong-thumb.webp",
+      116
+    ],
+    "y": 1384,
+    "dock": true,
+    "width": 1024
+  },
+  "focus": {
+    "y": 0,
+    "dock": false,
+    "width": 1440
+  },
+  "outline": "2px solid rgb(255, 255, 255)",
+  "hover": {
+    "y": 932,
+    "dock": true,
+    "width": 1440
+  },
+  "motion": [
+    "none",
+    "none"
+  ]
+}

@@ -21,7 +21,7 @@
 }
 
 .btn--sm {
-  min-height: 40px;
+  min-height: 44px;
   padding: 0.4rem 1rem;
   font-size: var(--text-sm);
 }
@@ -303,3 +303,7 @@
 }
 
 
+
+@media (max-width: 1359px) {
+  .floating-zalo, .scroll-to-top { display: none; }
+}

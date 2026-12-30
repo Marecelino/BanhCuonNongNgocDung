@@ -1,6 +1,6 @@
-import { formatVnd } from '../data/menu';
+import { formatVnd, foodSrcSet, dishSizes } from '../data/menu';
 
-export function MenuDishCard({ item }) {
+export function MenuDishCard({ item, priority = false, titleAs: TitleTag = 'h4' }) {
   const {
     name,
     price,
@@ -18,26 +18,22 @@ export function MenuDishCard({ item }) {
   const isPlaceholder = imageStatus === 'placeholder-license-unverified';
 
   // Responsive srcset when thumbnail variant is available
-  const srcSet = imageThumb && imageThumb !== image
-    ? `${imageThumb} 480w, ${image} 1200w`
-    : undefined;
+  const srcSet = foodSrcSet(image, imageThumb);
 
-  const sizes = srcSet
-    ? '(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 300px'
-    : undefined;
+  const sizes = srcSet ? dishSizes : undefined;
 
   return (
     <article className="menu-dish-card">
       <div className="menu-dish-card__media">
         <picture>
           <source type="image/webp" srcSet={srcSet || image} sizes={sizes} />
-          {imageFallback && <source type="image/png" srcSet={imageFallback} />}
           <img
-            src={image}
+            src={imageFallback || image}
             alt={imageAlt || name}
             width="600"
             height="450"
-            loading="lazy"
+            loading={priority ? 'eager' : 'lazy'}
+            fetchPriority={priority ? 'high' : 'auto'}
             decoding="async"
             className="menu-dish-card__image"
             style={{ objectPosition: imagePosition }}
@@ -60,7 +56,7 @@ export function MenuDishCard({ item }) {
 
       <div className="menu-dish-card__body">
         <div className="menu-dish-card__header">
-          <h4 className="menu-dish-card__title">{name}</h4>
+          <TitleTag className="menu-dish-card__title">{name}</TitleTag>
           <div className="menu-dish-card__pricing">
             <span className="menu-dish-card__price tabular-nums">
               {formatVnd(price)}

@@ -3,7 +3,7 @@ import { SectionHeading } from '../components/SectionHeading';
 import { MenuDishCard } from '../components/MenuDishCard';
 import { MenuItemRow } from '../components/MenuItemRow';
 import { ButtonLink } from '../components/ButtonLink';
-import { menuGroups } from '../data/menu';
+import { menuGroups, foodSrcSet } from '../data/menu';
 import { restaurant } from '../data/restaurant';
 
 export function MenuSection() {
@@ -17,7 +17,6 @@ export function MenuSection() {
         <SectionHeading
           eyebrow="Thực đơn quán"
           title="Món ngon ăn sáng"
-          subtitle="Tất cả các món đều được chế biến nóng hổi, thơm ngon cùng nước mắm chấm và rau sống tươi."
           align="center"
         />
 
@@ -41,7 +40,10 @@ export function MenuSection() {
                 </div>
               </div>
 
-              <div className="menu-dishes-grid">
+              <ul className="menu-card__list menu-summary">
+                {hotGroup.items.map(item => <MenuItemRow key={item.id} item={item} />)}
+              </ul>
+              <div id="hinh-anh" className="menu-dishes-grid">
                 {hotGroup.items.map((item) => (
                   <MenuDishCard key={item.id} item={item} />
                 ))}
@@ -57,18 +59,11 @@ export function MenuSection() {
                   <picture>
                     <source
                       type="image/webp"
-                      srcSet={
-                        kiloGroup.categoryImageThumb
-                          ? `${kiloGroup.categoryImageThumb} 480w, ${kiloGroup.categoryImage} 1200w`
-                          : kiloGroup.categoryImage
-                      }
-                      sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 300px"
+                      srcSet={foodSrcSet(kiloGroup?.categoryImage, kiloGroup?.categoryImageThumb)}
+                      sizes="(max-width: 639px) calc(100vw - 64px), (max-width: 1023px) 44vw, 280px"
                     />
-                    {kiloGroup.categoryImageFallback && (
-                      <source type="image/png" srcSet={kiloGroup.categoryImageFallback} />
-                    )}
                     <img
-                      src={kiloGroup.categoryImage}
+                      src={kiloGroup.categoryImageFallback || kiloGroup.categoryImage}
                       alt={kiloGroup.categoryImageAlt}
                       width="600"
                       height="450"
@@ -77,9 +72,6 @@ export function MenuSection() {
                       className="kilo-card__image"
                     />
                   </picture>
-                  <span className="kilo-card__badge-note">
-                    Bánh cuốn nóng theo ký
-                  </span>
                 </div>
                 <div className="kilo-card__content">
                   <div className="menu-card__header">
@@ -100,7 +92,7 @@ export function MenuSection() {
                     ))}
                   </ul>
                   <p className="kilo-card__note">
-                    * Bánh cuốn và bánh ướt được tráng mới nóng mỗi sáng theo yêu cầu. Thích hợp cho bữa sáng gia đình hoặc sự kiện. Vui lòng gọi điện trước để quán chuẩn bị kịp thời.
+                    Vui lòng gọi trước để quán chuẩn bị bánh cuốn hoặc bánh ướt theo ký.
                   </p>
                 </div>
               </div>
@@ -128,7 +120,7 @@ export function MenuSection() {
                 </ul>
                 <div className="extra-card__details">
                   <p className="extra-card__note">
-                    Chả lụa thái dày thơm béo, ăn kèm tăng hương vị đậm đà cho tô bún hoặc đĩa bánh cuốn nóng.
+                    Khi đặt món, bạn có thể dặn quán số miếng chả muốn gọi thêm.
                   </p>
                 </div>
               </div>
@@ -139,16 +131,29 @@ export function MenuSection() {
         {/* Menu Call-to-action note */}
         <div className="menu-section__cta-box">
           <p className="menu-section__cta-text">
-            Quý khách đặt số lượng lớn theo ký hoặc món nóng cho bữa sáng, vui lòng gọi điện thoại để quán chuẩn bị trước nhanh chóng.
+            {restaurant.orderNote}
           </p>
-          <ButtonLink
-            href={restaurant.phoneHref}
-            variant="primary"
-            size="md"
-            ariaLabel={`Gọi đặt món qua điện thoại: ${restaurant.phoneDisplay}`}
-          >
-            Gọi đặt món ngay: {restaurant.phoneDisplay}
-          </ButtonLink>
+          <div className="dln-cross-links">
+            <ButtonLink
+              href={restaurant.phoneHref}
+              variant="primary"
+              size="md"
+              ariaLabel={`Gọi đặt món qua điện thoại: ${restaurant.phoneDisplay}`}
+            >
+              Gọi {restaurant.phoneDisplay}
+            </ButtonLink>
+            {restaurant.zaloUrl && (
+              <ButtonLink href={restaurant.zaloUrl} variant="secondary" className="menu-section__zalo">
+                Nhắn Zalo
+              </ButtonLink>
+            )}
+            <ButtonLink href="/thuc-don/" variant="secondary" size="md">
+              Thực đơn &amp; Bảng giá →
+            </ButtonLink>
+            <ButtonLink href="/banh-cuon-ky/" variant="ghost" size="md">
+              Bánh cuốn ký →
+            </ButtonLink>
+          </div>
         </div>
       </Container>
     </section>

@@ -1,0 +1,143 @@
+[
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        36.697999998927116,
+        46.17100000008941
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "Low",
+        4713,
+        111.55600000172853,
+        121.7960000000894
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "Low",
+        5976,
+        112.36799999698997,
+        124.79399999976158
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "Low",
+        4255,
+        112.57699999958277,
+        126.02199999988079
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-CV79wd8q.js",
+        283566,
+        82237
+      ]
+    ],
+    "path": "/",
+    "i": 1,
+    "performance": 97,
+    "lcp": 2636.9437000000003,
+    "cls": 0.0001997261889064623,
+    "tbt": 7.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        27.576999999582767,
+        42.369000002741814
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "Low",
+        4713,
+        170.23699999973178,
+        182.32800000160933
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "Low",
+        5976,
+        170.72400000318885,
+        189.98499999940395
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "Low",
+        4255,
+        170.92500000074506,
+        195.60000000149012
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-CV79wd8q.js",
+        283566,
+        82237
+      ]
+    ],
+    "path": "/",
+    "i": 2,
+    "performance": 96,
+    "lcp": 2668.6331250000003,
+    "cls": 0.0001997261889064623,
+    "tbt": 21,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        17.628000002354383,
+        21.095000002533197
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "Low",
+        4713,
+        141.62600000202656,
+        159.6850000023842
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "Low",
+        5976,
+        141.8559999987483,
+        161.87400000169873
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "Low",
+        4255,
+        141.992000002414,
+        168.05200000107288
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-CV79wd8q.js",
+        283566,
+        82237
+      ]
+    ],
+    "path": "/",
+    "i": 3,
+    "performance": 99,
+    "lcp": 2184.3776,
+    "cls": 0.0001997261889064623,
+    "tbt": 17.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  }
+]

@@ -1,89 +1,32 @@
-import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { menuGroups, formatVnd } from '../data/menu';
+import { foodSrcSet, formatVnd, heroSizes } from '../data/menu';
 
-export function HeroPlateShowcase() {
-  const hotGroup = menuGroups.find((g) => g.id === 'mon-nong');
-  const hotDishes = hotGroup?.items || [];
-  const [activeDish, setActiveDish] = useState(hotDishes[0]);
-
-  if (!activeDish) return null;
-
+export function HeroPlateShowcase({ dishes, activeDish, onSelect, showCaption }) {
   return (
     <div className="hero-showcase">
-      {/* Mảng nền cong thương hiệu có overflow: hidden bảo vệ */}
-      <div className="hero-showcase__curved-bg" aria-hidden="true" />
-
-      {/* Sân khấu đĩa thức ăn */}
-      <div className="hero-showcase__stage">
-        {/* Bóng đổ tĩnh - không quay theo đĩa */}
-        <div className="hero-showcase__shadow" aria-hidden="true" />
-
-        {/* Đĩa thức ăn xoay tròn */}
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={`plate-${activeDish.id}`}
-            className="hero-showcase__plate"
-            initial={{ opacity: 0, rotate: -75, scale: 0.88 }}
-            animate={{ opacity: 1, rotate: 0, scale: 1 }}
-            exit={{ opacity: 0, rotate: 75, scale: 0.88 }}
-            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-          >
-            <div className="hero-showcase__rim" aria-hidden="true" />
-            <img
-              src={activeDish.image}
-              alt={activeDish.imageAlt || activeDish.name}
-              className="hero-showcase__img"
-              width="450"
-              height="450"
-              loading="eager"
-            />
-          </motion.div>
-        </AnimatePresence>
-
-        {/* Tên món và giá chuẩn VND */}
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={`info-${activeDish.id}`}
-            className="hero-showcase__info"
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -12 }}
-            transition={{ duration: 0.3 }}
-          >
-            <h3 className="hero-showcase__dish-name">{activeDish.name}</h3>
-            <span className="hero-showcase__dish-price">{formatVnd(activeDish.price)}</span>
-          </motion.div>
-        </AnimatePresence>
-      </div>
-
-      {/* Thanh chọn 4 món bên dưới */}
-      <div className="hero-showcase__carousel" role="tablist" aria-label="Chọn món hiển thị trên đĩa xoay">
-        {hotDishes.map((dish) => {
-          const isActive = activeDish.id === dish.id;
-          return (
-            <button
-              key={dish.id}
-              type="button"
-              role="tab"
-              aria-selected={isActive}
-              className={`hero-showcase__thumb ${isActive ? 'is-active' : ''}`}
-              onClick={() => setActiveDish(dish)}
-              aria-label={`Xem đĩa món ${dish.name}`}
-            >
-              <img
-                src={dish.imageThumb || dish.image}
-                alt=""
-                width="70"
-                height="70"
-                loading="lazy"
-              />
-            </button>
-          );
-        })}
+      <picture>
+        <source type="image/webp" srcSet={foodSrcSet(activeDish.image, activeDish.imageThumb)}
+          sizes={heroSizes} />
+        <img className={`hero-showcase__img${activeDish.id === 'bun-cha-ha-noi' ? ' hero-showcase__img--small' : ''}`} src={activeDish.imageFallback} alt={activeDish.imageAlt}
+          width="600" height="450" fetchPriority="high" />
+      </picture>
+      {showCaption && (
+        <span className="hero-showcase__caption" aria-hidden="true">
+          {activeDish.name} <strong>{formatVnd(activeDish.price)}</strong>
+        </span>
+      )}
+      <div className="hero-showcase__carousel" role="group" aria-label="Chọn ảnh món ăn">
+        {dishes.map(dish => (
+          <button key={dish.id} type="button" className="hero-showcase__thumb"
+            aria-pressed={activeDish.id === dish.id} onClick={() => onSelect(dish)}
+            aria-label={`Xem ${dish.name}`}>
+            <picture>
+              <source type="image/webp" srcSet={dish.imageMini} />
+              <img src={dish.imageFallback} alt="" width="70" height="54"
+                loading="lazy" fetchPriority="low" decoding="async" />
+            </picture>
+          </button>
+        ))}
       </div>
     </div>
   );
 }
-
-export default HeroPlateShowcase;

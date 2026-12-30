@@ -1,12 +1,12 @@
+import { ContactActions } from '../components/ContactActions';
 import { Container } from '../components/Container';
 import { SectionHeading } from '../components/SectionHeading';
-import { ButtonLink } from '../components/ButtonLink';
 import { GoogleMapEmbed } from '../components/GoogleMapEmbed';
 import { restaurant } from '../data/restaurant';
 
 export function ContactSection({ contactRef }) {
   return (
-    <section id="lien-he" ref={contactRef} className="contact-section section-padding">
+    <section id="lien-he" className="contact-section section-padding">
       <Container>
         <SectionHeading
           eyebrow="Địa điểm &amp; Liên hệ"
@@ -46,7 +46,10 @@ export function ContactSection({ contactRef }) {
                 </div>
                 <div className="contact-info-item__content">
                   <span className="contact-info-item__label">Giờ phục vụ</span>
-                  <strong className="contact-info-item__value">Mở cửa: {restaurant.openingHoursDisplay}</strong>
+                  <strong className="contact-info-item__value">{restaurant.openingHoursDisplay}</strong>
+                  {restaurant.openingDays && (
+                    <p className="contact-info-item__desc">{restaurant.openingDays}</p>
+                  )}
 
                 </div>
               </div>
@@ -67,46 +70,12 @@ export function ContactSection({ contactRef }) {
             </div>
 
             {/* Thao tác liên hệ */}
-            <div className="contact-section__actions">
-              <ButtonLink
-                href={restaurant.phoneHref}
-                variant="primary"
-                size="md"
-                className="btn--full"
-                ariaLabel={`Gọi đặt món: ${restaurant.phoneDisplay}`}
-              >
-                Gọi đặt món — {restaurant.phoneDisplay}
-              </ButtonLink>
-
-              {/* Nút chỉ đường hiển thị trên Desktop */}
-              <ButtonLink
-                href={restaurant.mapUrl}
-                variant="secondary"
-                size="md"
-                external
-                className="btn--full contact-section__cta-directions--desktop"
-                ariaLabel="Mở chỉ đường trên ứng dụng Google Maps"
-              >
-                Chỉ đường đến quán ↗
-              </ButtonLink>
-            </div>
+            <ContactActions ref={contactRef} />
           </div>
 
           {/* Cột bản đồ vị trí Google Maps */}
           <div className="contact-section__map-wrap">
             <GoogleMapEmbed />
-
-            {/* Nút chỉ đường hiển thị trên Mobile ngay dưới bản đồ */}
-            <ButtonLink
-              href={restaurant.mapUrl}
-              variant="secondary"
-              size="md"
-              external
-              className="btn--full contact-section__cta-directions--mobile"
-              ariaLabel="Mở chỉ đường trên ứng dụng Google Maps"
-            >
-              Chỉ đường đến quán ↗
-            </ButtonLink>
           </div>
         </div>
       </Container>

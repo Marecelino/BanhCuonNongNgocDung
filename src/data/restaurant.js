@@ -6,10 +6,13 @@ export const restaurant = {
   phoneDisplay: "0388 506 360",
   phoneHref: "tel:0388506360",
   openingHoursDisplay: "05:00–10:30",
-  openingDays: null, // Unknown; do not imply daily opening
+  openingDays: "Tất cả các ngày trong tuần",
+  openingDaysSchema: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  orderNote: "Quán nhận đặt món trước 05:00. Vui lòng xác nhận giờ lấy món với quán.",
   mapUrl: "https://maps.app.goo.gl/RoiN2qYnvUcMYCFQ6",
   mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3918.8526469330914!2d106.8060858!3d10.8225865!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317527df79abcf83%3A0xaf357b8eaed3c21e!2sQuan%20ngoc%20dung!5e0!3m2!1svi!2s!4v1794295463121!5m2!1svi!2s",
   address: {
+    short: "353D Lã Xuân Oai, P. Long Phước, TP.HCM",
     streetAddress: "353D, đường Lã Xuân Oai",
     addressLocality: "Phường Long Phước",
     addressRegion: "Thành phố Hồ Chí Minh",

@@ -1,0 +1,953 @@
+[
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        59.51799999922514,
+        69.31699999794364
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "High",
+        4713,
+        68.67799999937415,
+        80.91699999943376
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "High",
+        5976,
+        68.95299999788404,
+        80.08799999952316
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "High",
+        4255,
+        69.13800000026822,
+        82.09199999645352
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/",
+    "i": 1,
+    "performance": 96,
+    "lcp": 2656.6101,
+    "cls": 0.0001997261889064623,
+    "tbt": 41,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        22.19600000232458,
+        26.267000000923872
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "High",
+        4713,
+        27.112999998033047,
+        38.77099999785423
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "High",
+        5976,
+        27.36199999973178,
+        38.92500000074506
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "High",
+        4255,
+        27.49100000038743,
+        40.462000001221895
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/",
+    "i": 2,
+    "performance": 96,
+    "lcp": 2731.0534,
+    "cls": 0.0001997261889064623,
+    "tbt": 25.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        36.43800000473857,
+        47.53100000321865
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-mini.webp",
+        "High",
+        4713,
+        41.58000000193715,
+        49.96300000324845
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi-mini.webp",
+        "High",
+        5976,
+        41.86600000411272,
+        51.730000004172325
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-mini.webp",
+        "High",
+        4255,
+        42.06700000166893,
+        50.341000001877546
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/",
+    "i": 3,
+    "performance": 96,
+    "lcp": 2653.8815999999997,
+    "cls": 0.0001997261889064623,
+    "tbt": 54.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        101.31799999624491,
+        110.38999999687076
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi.webp",
+        "Low",
+        45310,
+        203.22099999710917,
+        218.1819999963045
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-720.webp",
+        "Low",
+        32690,
+        203.47499999776483,
+        218.70499999821186
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-720.webp",
+        "Low",
+        46868,
+        203.62099999561906,
+        223.77899999916553
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/thuc-don/",
+    "i": 1,
+    "performance": 97,
+    "lcp": 2519.053,
+    "cls": 0.00120534645709381,
+    "tbt": 11.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        24.037000004202127,
+        29.25500000268221
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi.webp",
+        "Low",
+        45310,
+        185.21600000187755,
+        239.89200000092387
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-720.webp",
+        "Low",
+        32690,
+        187.8910000026226,
+        243.89000000059605
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-720.webp",
+        "Low",
+        46868,
+        191.09300000220537,
+        376.65300000458956
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/thuc-don/",
+    "i": 2,
+    "performance": 100,
+    "lcp": 1485.2743,
+    "cls": 0.00111514942233763,
+    "tbt": 82,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-720.webp",
+        "High",
+        42342,
+        44.1600000038743,
+        66.46499999985099
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-cha-ha-noi.webp",
+        "Low",
+        45310,
+        177.32799999788404,
+        183.7989999987185
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-cha-cu-cai-trang-720.webp",
+        "Low",
+        32690,
+        177.7990000024438,
+        189.7880000025034
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-720.webp",
+        "Low",
+        46868,
+        179.22500000149012,
+        219.55800000205636
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/thuc-don/",
+    "i": 3,
+    "performance": 98,
+    "lcp": 2051.6129,
+    "cls": 0.00120534645709381,
+    "tbt": 93,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky.webp",
+        "Low",
+        115709,
+        98.22800000011921,
+        105.45699999853969
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/banh-cuon-ky/",
+    "i": 1,
+    "performance": 100,
+    "lcp": 1734.6142999999997,
+    "cls": 0.001056500201706053,
+    "tbt": 0,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky.webp",
+        "Low",
+        115709,
+        132.1469999998808,
+        140.3340000025928
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/banh-cuon-ky/",
+    "i": 2,
+    "performance": 99,
+    "lcp": 2006.306,
+    "cls": 0.001056500201706053,
+    "tbt": 10,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky.webp",
+        "Low",
+        115709,
+        159.6579999998212,
+        167.9970000013709
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/banh-cuon-ky/",
+    "i": 3,
+    "performance": 99,
+    "lcp": 2107.8671,
+    "cls": 0.001056500201706053,
+    "tbt": 20.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-thumb.webp",
+        "Low",
+        29972,
+        97.29699999466538,
+        108.1769999973476
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        97.53399999812245,
+        107.77899999916553
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        97.68599999696016,
+        108.41699999943376
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/tin-tuc/",
+    "i": 1,
+    "performance": 100,
+    "lcp": 1478.8767,
+    "cls": 0.000511071475683749,
+    "tbt": 6,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-thumb.webp",
+        "Low",
+        29972,
+        133.31599999591708,
+        148.76799999549985
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        133.9269999973476,
+        147.0379999987781
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        134.13999999687076,
+        151.14099999517202
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/tin-tuc/",
+    "i": 2,
+    "performance": 98,
+    "lcp": 2186.3695,
+    "cls": 0.0004896394460583015,
+    "tbt": 3.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-thumb.webp",
+        "Low",
+        29972,
+        137.55299999564886,
+        142.17199999839067
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        137.7829999960959,
+        143.97499999776483
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        137.91499999910593,
+        144.16999999806285
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/tin-tuc/",
+    "i": 3,
+    "performance": 99,
+    "lcp": 1732.2891,
+    "cls": 0.000511071475683749,
+    "tbt": 81,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-720.webp",
+        "High",
+        37576,
+        100.99299999698997,
+        104.48299999907613
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        182.5139999985695,
+        188.714999999851
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        182.80899999663234,
+        188.972999997437
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/tin-tuc/huong-dan-dat-banh-cuon-ky-long-phuoc/",
+    "i": 1,
+    "performance": 98,
+    "lcp": 2332.3003,
+    "cls": 0.001531695933944536,
+    "tbt": 1,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-720.webp",
+        "High",
+        37576,
+        39.25099999830127,
+        44.80000000074506
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        123.30099999904633,
+        129.05000000074506
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        123.64299999922514,
+        129.2360000014305
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/tin-tuc/huong-dan-dat-banh-cuon-ky-long-phuoc/",
+    "i": 2,
+    "performance": 98,
+    "lcp": 2367.0429999999997,
+    "cls": 0.001531695933944536,
+    "tbt": 7.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-ky-720.webp",
+        "High",
+        37576,
+        21.415999997407198,
+        24.596999999135733
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/banh-cuon-nong-thumb.webp",
+        "Low",
+        34194,
+        93.79199999943376,
+        104.3179999999702
+      ],
+      [
+        "http://127.0.0.1:4382/images/menu/bun-moc-suon-non-thumb.webp",
+        "Low",
+        36260,
+        94.03999999910593,
+        109.57400000095367
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ]
+    ],
+    "path": "/tin-tuc/huong-dan-dat-banh-cuon-ky-long-phuoc/",
+    "i": 3,
+    "performance": 98,
+    "lcp": 2339.1526,
+    "cls": 0.001531695933944536,
+    "tbt": 0.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBo…",
+        "Low",
+        0,
+        650.7829999960959,
+        650.8919999971986
+      ],
+      [
+        "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i6683018&2i3940526&2e1&3u15&4m2&1u216&2u160&5m6&1e0&5svi&6sus&10b1&12b1&14i47083502&8e1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=7238",
+        "Low",
+        7704,
+        658.8379999957979,
+        810.1509999968112
+      ],
+      [
+        "https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i26106!3i15393!4i256!2m3!1e0!2sm!3i807576314!2m3!1e2!2sspotlit!5i1!3m13!2svi!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y3563798520906108803!2y12625132983151739422!2s%2Fg%2F11fmh7hd2n!4m2!1x108225865!2x1068086607!15sgcid%3Abistro!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=58092",
+        "Low",
+        37564,
+        1098.002999998629,
+        3322.7619999982417
+      ],
+      [
+        "https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i26105!3i15393!4i256!2m3!1e0!2sm!3i807576188!2m3!1e2!2sspotlit!5i1!3m13!2svi!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y3563798520906108803!2y12625132983151739422!2s%2Fg%2F11fmh7hd2n!4m2!1x108225865!2x1068086607!15sgcid%3Abistro!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=20996",
+        "Low",
+        38396,
+        1098.2549999952316,
+        3442.1599999964237
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ],
+      [
+        "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js",
+        255308,
+        76146
+      ],
+      [
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=vi&experimentation=allowed&callback=onApiLoad",
+        15891,
+        2881
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/search.js",
+        2582,
+        1150
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/geometry.js",
+        7530,
+        2724
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/main.js",
+        310876,
+        87872
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/common.js",
+        132836,
+        38639
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/util.js",
+        319839,
+        72653
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/map.js",
+        82343,
+        26220
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/controls.js",
+        106395,
+        27520
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places_impl.js",
+        13548,
+        3627
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places.js",
+        564290,
+        105001
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/onion.js",
+        28772,
+        9634
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/search_impl.js",
+        3564,
+        1347
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/log.js",
+        30819,
+        11198
+      ]
+    ],
+    "path": "/lien-he/",
+    "i": 1,
+    "performance": 100,
+    "lcp": 1359.261,
+    "cls": 0.00007220681085601127,
+    "tbt": 8.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBo…",
+        "Low",
+        0,
+        516.0179999992251,
+        516.0940000005066
+      ],
+      [
+        "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i6683018&2i3940526&2e1&3u15&4m2&1u216&2u160&5m6&1e0&5svi&6sus&10b1&12b1&14i47083502&8e1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=7238",
+        "High",
+        7706,
+        522.7820000015199,
+        704.8300000019372
+      ],
+      [
+        "https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i26106!3i15393!4i256!2m3!1e0!2sm!3i807576314!2m3!1e2!2sspotlit!5i1!3m13!2svi!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y3563798520906108803!2y12625132983151739422!2s%2Fg%2F11fmh7hd2n!4m2!1x108225865!2x1068086607!15sgcid%3Abistro!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=58092",
+        "Low",
+        37564,
+        932.7740000002086,
+        1541.9009999968112
+      ],
+      [
+        "https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i26105!3i15393!4i256!2m3!1e0!2sm!3i807576188!2m3!1e2!2sspotlit!5i1!3m13!2svi!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y3563798520906108803!2y12625132983151739422!2s%2Fg%2F11fmh7hd2n!4m2!1x108225865!2x1068086607!15sgcid%3Abistro!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=20996",
+        "Low",
+        38396,
+        933.0280000008643,
+        1963.8570000007749
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ],
+      [
+        "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js",
+        255308,
+        76146
+      ],
+      [
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=vi&experimentation=allowed&callback=onApiLoad",
+        15891,
+        2869
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/geometry.js",
+        7530,
+        2727
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/search.js",
+        2582,
+        1154
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/main.js",
+        310876,
+        87876
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/common.js",
+        132836,
+        38644
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/util.js",
+        319839,
+        72659
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/map.js",
+        82343,
+        26226
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/controls.js",
+        106395,
+        27527
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places_impl.js",
+        13548,
+        3633
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places.js",
+        564290,
+        105009
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/onion.js",
+        28772,
+        9644
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/search_impl.js",
+        3564,
+        1352
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/log.js",
+        30819,
+        11206
+      ]
+    ],
+    "path": "/lien-he/",
+    "i": 2,
+    "performance": 100,
+    "lcp": 1360.881,
+    "cls": 0.00006744931372138537,
+    "tbt": 5.5,
+    "version": "12.4.0",
+    "device": "mobile"
+  },
+  {
+    "images": [
+      [
+        "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBo…",
+        "Low",
+        0,
+        1187.0709999985993,
+        1187.1409999988973
+      ],
+      [
+        "https://maps.googleapis.com/maps/api/js/StaticMapService.GetMapImage?1m2&1i6683018&2i3940526&2e1&3u15&4m2&1u216&2u160&5m6&1e0&5svi&6sus&10b1&12b1&14i47083502&8e1&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=7238",
+        "Low",
+        7706,
+        1191.6169999986887,
+        1596.3739999979734
+      ],
+      [
+        "https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i26106!3i15393!4i256!2m3!1e0!2sm!3i807576314!2m3!1e2!2sspotlit!5i1!3m13!2svi!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y3563798520906108803!2y12625132983151739422!2s%2Fg%2F11fmh7hd2n!4m2!1x108225865!2x1068086607!15sgcid%3Abistro!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=58092",
+        "Low",
+        37564,
+        2249.56099999696,
+        2931.6710000000894
+      ],
+      [
+        "https://www.google.com/maps/vt?pb=!1m5!1m4!1i15!2i26105!3i15393!4i256!2m3!1e0!2sm!3i807576188!2m3!1e2!2sspotlit!5i1!3m13!2svi!3sUS!5e289!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!4e0!5m2!1e3!5f2!23i47083502!27m16!299174093m15!14m14!1m8!1m2!1y3563798520906108803!2y12625132983151739422!2s%2Fg%2F11fmh7hd2n!4m2!1x108225865!2x1068086607!15sgcid%3Abistro!2b0!3b0!6b0!8b0!9b0&key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&token=20996",
+        "Low",
+        0,
+        2249.2039999999106,
+        null
+      ]
+    ],
+    "jsBytes": [
+      [
+        "http://127.0.0.1:4382/assets/index-DBje1eN4.js",
+        283514,
+        82232
+      ],
+      [
+        "https://maps.gstatic.com/maps-api-v3/embed/js/67/5c/intl/vi_ALL/init_embed.js",
+        255308,
+        76146
+      ],
+      [
+        "https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&paint_origin=&libraries=geometry,search&v=weekly&loading=async&language=vi&experimentation=allowed&callback=onApiLoad",
+        15891,
+        2881
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/search.js",
+        2582,
+        1163
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/geometry.js",
+        7530,
+        2734
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/main.js",
+        310876,
+        87885
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/common.js",
+        132836,
+        38649
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/util.js",
+        319839,
+        72663
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/map.js",
+        82343,
+        26230
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/controls.js",
+        106395,
+        27530
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places_impl.js",
+        13548,
+        3637
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/places.js",
+        564290,
+        105011
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/onion.js",
+        28772,
+        9644
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/search_impl.js",
+        3564,
+        1357
+      ],
+      [
+        "https://maps.googleapis.com/maps-api-v3/api/js/67/5c/intl/vi_ALL/log.js",
+        30819,
+        11206
+      ]
+    ],
+    "path": "/lien-he/",
+    "i": 3,
+    "performance": 99,
+    "lcp": 1962.7497999999998,
+    "cls": 0.00007220681085601127,
+    "tbt": 0,
+    "version": "12.4.0",
+    "device": "mobile"
+  }
+]
