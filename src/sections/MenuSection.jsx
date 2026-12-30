@@ -40,12 +40,9 @@ export function MenuSection() {
                 </div>
               </div>
 
-              <ul className="menu-card__list menu-summary">
-                {hotGroup.items.map(item => <MenuItemRow key={item.id} item={item} />)}
-              </ul>
               <div id="hinh-anh" className="menu-dishes-grid">
                 {hotGroup.items.map((item) => (
-                  <MenuDishCard key={item.id} item={item} />
+                  <MenuDishCard compact key={item.id} item={item} />
                 ))}
               </div>
             </div>
@@ -133,7 +130,7 @@ export function MenuSection() {
           <p className="menu-section__cta-text">
             {restaurant.orderNote}
           </p>
-          <div className="dln-cross-links">
+          <div className="dln-cross-links menu-section__contacts">
             <ButtonLink
               href={restaurant.phoneHref}
               variant="primary"
@@ -143,16 +140,14 @@ export function MenuSection() {
               Gọi {restaurant.phoneDisplay}
             </ButtonLink>
             {restaurant.zaloUrl && (
-              <ButtonLink href={restaurant.zaloUrl} variant="secondary" className="menu-section__zalo">
+              <ButtonLink href={restaurant.zaloUrl} variant="secondary">
                 Nhắn Zalo
               </ButtonLink>
             )}
-            <ButtonLink href="/thuc-don/" variant="secondary" size="md">
-              Thực đơn &amp; Bảng giá →
-            </ButtonLink>
-            <ButtonLink href="/banh-cuon-ky/" variant="ghost" size="md">
-              Bánh cuốn ký →
-            </ButtonLink>
+          </div>
+          <div className="dln-cross-links">
+            <a className="inline-editorial-link" href="/thuc-don/">Thực đơn &amp; Bảng giá →</a>
+            <a className="inline-editorial-link" href="/banh-cuon-ky/">Bánh cuốn ký →</a>
           </div>
         </div>
       </Container>

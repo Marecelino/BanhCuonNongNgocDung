@@ -2,9 +2,9 @@ import { Container } from '../components/Container';
 import { restaurant } from '../data/restaurant';
 import { primaryNavItems } from '../data/siteConfig';
 
-export function SiteFooter() {
+export function SiteFooter({ home }) {
   return (
-    <footer className="site-footer">
+    <footer className={home ? 'site-footer site-footer--home' : 'site-footer'}>
       <Container className="site-footer__container">
         <div className="site-footer__brand-block">
           <h2 className="site-footer__title">{restaurant.name}</h2>
@@ -50,7 +50,7 @@ export function SiteFooter() {
                 rel="noopener noreferrer"
                 className="site-footer__link site-footer__link--map"
               >
-                Chat Zalo chính thức&nbsp;↗
+                {home ? 'Zalo' : 'Chat Zalo chính thức'}&nbsp;↗
               </a>
             )}
           </div>

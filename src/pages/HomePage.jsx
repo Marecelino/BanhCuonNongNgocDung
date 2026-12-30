@@ -36,8 +36,8 @@ export function HomePage() {
     <SiteLayout currentPath="/" dockVisibleOverride={isDockVisible}>
       <HeroSection heroRef={heroRef} />
       <MenuSection />
-      <ContactSection contactRef={contactRef} />
       <LatestNewsSection />
+      <ContactSection contactRef={contactRef} />
     </SiteLayout>
   );
 }

@@ -43,7 +43,7 @@ export function SiteLayout({
       >
         {children}
       </main>
-      <SiteFooter />
+      <SiteFooter home={currentPath === '/'} />
       {!hideContactDock && <ContactDock isVisible={isDockVisible} />}
       <FloatingZalo />
       <ScrollToTop />

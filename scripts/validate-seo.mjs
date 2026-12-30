@@ -55,6 +55,23 @@ function validatePrices(route, html, schemas) {
     ?? catalog?.itemListElement.map(offer => [offer.itemOffered.name, offer]) ?? [];
   const rows = [...html.matchAll(/<li class="menu-item-row">([\s\S]*?)<\/li>/g)]
     .map(match => decodeHtmlAttr(match[1].replace(/<[^>]*>/g, '')).replace(/\s/g, ''));
+  // The home page lists hot dishes only on cards. Check the full card
+  // content on both pages even when CSS limits the visible description.
+  if (route.pageKey !== 'kilo') {
+    const dishes = menuGroups.find(group => group.id === 'mon-nong').items;
+    const cards = [...html.matchAll(/<article class="menu-dish-card">([\s\S]*?)<\/article>/g)];
+    if (cards.length !== dishes.length) addError('[menu] Card count on ' + route.path);
+    for (const [index, item] of dishes.entries()) {
+      const card = cards[index]?.[1] ?? '';
+      const title = decodeHtmlAttr(card.match(/class="menu-dish-card__title">([^<]+)/)?.[1] ?? '');
+      const price = card.match(/class="menu-dish-card__price tabular-nums">([^<]+)/)?.[1];
+      const description = decodeHtmlAttr(card.match(/class="menu-dish-card__description">([^<]+)/)?.[1] ?? '');
+      if (title !== item.name || price !== formatVnd(item.price) || description !== item.description) {
+        addError('[menu] Incorrect card for ' + item.name + ' on ' + route.path);
+      }
+      if (route.pageKey === 'home') rows.push((title + price).replace(/\s/g, ''));
+    }
+  }
   const groups = route.pageKey === 'kilo' ? menuGroups.slice(1) : menuGroups;
   const expected = groups.flatMap(group => group.items);
   const structured = route.pageKey === 'kilo' ? groups[0].items : expected;

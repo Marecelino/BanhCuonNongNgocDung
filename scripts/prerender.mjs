@@ -47,6 +47,12 @@ function buildSeoHead(route, baseUrl, siteConfig, jsonLdItems) {
     `<meta name="robots" content="${escapeHtml(route.robots || 'index, follow')}" />`,
   ];
 
+  if (route.pageKey === 'home') {
+    for (const subset of ['vi', 'latin']) {
+      lines.push(`<link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/be-vietnam-pro-700-${subset}.woff2" />`);
+    }
+  }
+
   const firstDish = menuGroups.find(group => group.id === 'mon-nong').items[0];
   const cover = route.post?.coverImage;
   const sizes = { home: heroSizes, menu: dishSizes, 'news-detail': coverSizes }[route.pageKey];

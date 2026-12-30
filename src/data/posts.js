@@ -1,3 +1,4 @@
+import { localSeoPosts } from './localSeoPosts.js';
 import { restaurant } from './restaurant.js';
 
 // Structured news posts — V1 static local data
@@ -9,9 +10,11 @@ import { restaurant } from './restaurant.js';
 // Planned draft outlines live in src/data/postDrafts.js (kept out of production bundle).
 
 export const posts = [
+  ...localSeoPosts,
   {
     id: "huong-dan-dat-banh-cuon-ky-long-phuoc",
     slug: "huong-dan-dat-banh-cuon-ky-long-phuoc",
+    relatedSlugs: ["banh-uot-theo-ky-long-phuoc", "cha-an-kem-banh-cuon-mieng-hay-cay"],
     status: "published",
     featured: true,
     category: "cam-nang",
@@ -82,6 +85,7 @@ export const posts = [
   {
     id: "thuc-don-4-mon-nong-ngoc-dung",
     slug: "thuc-don-4-mon-nong-ngoc-dung",
+    relatedSlugs: ["banh-cuon-thu-duc-mot-phan-co-gi", "bun-cha-ha-noi-long-phuoc"],
     status: "published",
     featured: true,
     category: "thuc-don",
@@ -163,6 +167,7 @@ export const posts = [
   {
     id: "so-sanh-bun-moc-cu-cai-va-suon-non",
     slug: "so-sanh-bun-moc-cu-cai-va-suon-non",
+    relatedSlugs: ["bun-moc-thu-duc-cha-cu-cai-trang", "bun-moc-suon-non-q9-ngoc-dung"],
     status: "published",
     featured: true,
     category: "thuc-don",
@@ -251,8 +256,12 @@ export function getPostBySlug(slug) {
 }
 
 export function getRelatedPosts(currentSlug, limit = 2) {
-  const others = getPublishedPosts().filter((post) => post.slug !== currentSlug);
-  return others.slice(0, limit);
+  const published = getPublishedPosts();
+  const current = published.find(post => post.slug === currentSlug);
+  const preferred = current?.relatedSlugs ?? [];
+  const others = published.filter(post => post.slug !== currentSlug);
+  const related = preferred.map(slug => others.find(post => post.slug === slug)).filter(Boolean);
+  return [...related, ...others.filter(post => !preferred.includes(post.slug))].slice(0, limit);
 }
 
 export function estimateReadingMinutes(blocks = []) {

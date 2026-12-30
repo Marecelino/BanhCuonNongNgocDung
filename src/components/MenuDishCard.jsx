@@ -1,6 +1,6 @@
 import { formatVnd, foodSrcSet, dishSizes } from '../data/menu';
 
-export function MenuDishCard({ item, priority = false, titleAs: TitleTag = 'h4' }) {
+export function MenuDishCard({ item, priority = false, compact = false, titleAs: TitleTag = 'h4' }) {
   const {
     name,
     price,
@@ -20,7 +20,7 @@ export function MenuDishCard({ item, priority = false, titleAs: TitleTag = 'h4' 
   // Responsive srcset when thumbnail variant is available
   const srcSet = foodSrcSet(image, imageThumb);
 
-  const sizes = srcSet ? dishSizes : undefined;
+  const sizes = compact ? `(max-width: 767px) 110px, ${dishSizes}` : dishSizes;
 
   return (
     <article className="menu-dish-card">
