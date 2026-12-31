@@ -3,12 +3,13 @@ import { Breadcrumbs } from '../components/Breadcrumbs';
 import { MenuItemRow } from '../components/MenuItemRow';
 import { ButtonLink } from '../components/ButtonLink';
 import { SiteLayout } from '../components/SiteLayout';
-import { menuGroups, foodSrcSet } from '../data/menu';
+import { menuGroups, foodSrcSet, formatVnd } from '../data/menu';
 import { restaurant } from '../data/restaurant';
 
 export function KiloPage({ route }) {
   const kiloGroup = menuGroups.find((g) => g.id === 'banh-cuon-banh-uot-theo-ky');
   const extraGroup = menuGroups.find((g) => g.id === 'mon-them');
+  const mixedKiloTotal = kiloGroup.items.reduce((total, item) => total + item.price, 0);
 
   return (
     <SiteLayout currentPath={route.path}>
@@ -35,7 +36,7 @@ export function KiloPage({ route }) {
                   />
                   <img
                     src={kiloGroup?.categoryImageFallback || kiloGroup?.categoryImage}
-                    alt={kiloGroup?.categoryImageAlt}
+                    alt="Bánh cuốn bán theo ký tại quán Ngọc Dung"
                     width="600"
                     height="450"
                     loading="lazy"
@@ -53,6 +54,7 @@ export function KiloPage({ route }) {
                     <MenuItemRow key={item.id} item={item} />
                   ))}
                 </ul>
+                <p>Mua một ký bánh cuốn và một ký bánh ướt hết {formatVnd(mixedKiloTotal)} tiền bánh.</p>
               </div>
 
               {extraGroup && (
@@ -76,7 +78,7 @@ export function KiloPage({ route }) {
                     Gọi <strong>{restaurant.phoneDisplay}</strong> hoặc nhắn Zalo để báo số lượng và giờ ghé lấy.
                   </li>
                   <li>
-                    Ghé nhận bánh tại <strong>{restaurant.address.formatted}</strong> trong khung giờ{' '}
+                    Chờ quán xác nhận giờ lấy, rồi ghé <strong>{restaurant.address.formatted}</strong> trong khung giờ{' '}
                     <strong>{restaurant.openingHoursDisplay}</strong> hằng ngày.
                   </li>
                 </ol>

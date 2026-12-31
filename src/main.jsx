@@ -16,3 +16,7 @@ if (rootEl.hasChildNodes() && rootEl.firstElementChild) {
 } else {
   createRoot(rootEl).render(appNode);
 }
+
+if (import.meta.env.DEV && import.meta.env.VITE_PREVIEW_EVENTS === '1') {
+  import('./previewEvents.js');
+}

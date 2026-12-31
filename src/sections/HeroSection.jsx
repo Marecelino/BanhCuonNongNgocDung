@@ -37,7 +37,7 @@ export function HeroSection({ heroRef }) {
             <ButtonLink href={restaurant.phoneHref} ariaLabel={`Gọi đặt món ${restaurant.phoneDisplay}`}>
               Gọi {restaurant.phoneDisplay}
             </ButtonLink>
-            <ButtonLink href="#thuc-don" variant="secondary">Xem thực đơn</ButtonLink>
+            <ButtonLink href="/thuc-don/" variant="secondary">Xem thực đơn</ButtonLink>
             {restaurant.zaloUrl && (
               <a className="inline-editorial-link" href={restaurant.zaloUrl} target="_blank" rel="noopener noreferrer">Zalo ↗</a>
             )}

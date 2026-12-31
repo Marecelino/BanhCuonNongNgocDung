@@ -1,5 +1,9 @@
 import { localSeoPosts } from './localSeoPosts.js';
 import { restaurant } from './restaurant.js';
+import { menuGroups, formatVnd } from './menu.js';
+
+const breakfast = menuGroups.find(({ id }) => id === 'mon-nong').items;
+const hotPrice = (id) => formatVnd(breakfast.find((item) => item.id === id).price);
 
 // Structured news posts — V1 static local data
 // SECURITY RULE: Never insert raw HTML strings or use dangerouslySetInnerHTML.
@@ -90,20 +94,20 @@ export const posts = [
     featured: true,
     category: "thuc-don",
     targetDlnStage: "C",
-    title: "Sáng nay chọn bánh cuốn, bún chả hay bún mọc?",
-    seoTitle: "Chọn món sáng ở Long Phước theo khẩu vị | Ngọc Dung",
-    metaDescription: "Chọn món sáng tại Ngọc Dung, Long Phước theo sở thích của bạn. So sánh bánh cuốn, bún chả Hà Nội và hai lựa chọn bún mọc trước khi ghé quán.",
+    title: "Ăn sáng ở Long Phước với 30.000–40.000đ: chọn món gì ở Ngọc Dung?",
+    seoTitle: "Ăn sáng ở Long Phước từ 30.000đ | Chọn món tại Ngọc Dung",
+    metaDescription: "Chọn bánh cuốn nóng, bún chả Hà Nội hoặc hai loại bún mọc tại Ngọc Dung. Xem giá từng món trước khi ghé 353D Lã Xuân Oai ăn sáng.",
     robots: "index, follow",
     publishedAt: "2026-12-28",
-    updatedAt: "2026-12-30",
-    excerpt: "Chọn bánh cuốn nóng, bún chả hoặc một tô bún nước theo khẩu vị.",
+    updatedAt: "2026-12-31",
+    excerpt: "Ở Ngọc Dung, bánh cuốn nóng và bún chả Hà Nội đều có giá 30.000đ. Nếu muốn ăn bún nước, bạn có thể chọn bún mọc chả củ cải trắng 30.000đ hoặc bún mọc sườn non 40.000đ.",
     coverImage: {
-      src: "/images/menu/banh-cuon-nong.webp",
-      thumbSrc: "/images/menu/banh-cuon-nong-thumb.webp",
-      fallbackSrc: "/images/menu/banh-cuon-nong.jpg",
+      src: "/images/menu/bun-moc-suon-non.webp",
+      thumbSrc: "/images/menu/bun-moc-suon-non-thumb.webp",
+      fallbackSrc: "/images/menu/bun-moc-suon-non.jpg",
       width: 600,
       height: 450,
-      alt: "Đĩa bánh cuốn nóng kèm chả lụa, nem rán và hành phi tại quán Ngọc Dung",
+      alt: "Tô bún mọc sườn non trong thực đơn ăn sáng của Ngọc Dung",
       status: "owner-photo"
     },
     relatedLinks: [
@@ -114,6 +118,10 @@ export const posts = [
       {
         href: "/banh-cuon-ky/",
         anchorText: "Xem giá bánh cuốn và bánh ướt theo ký"
+      },
+      {
+        href: "/lien-he/",
+        anchorText: "Xem địa chỉ và chỉ đường đến Ngọc Dung"
       }
     ],
     blocks: [
@@ -125,7 +133,7 @@ export const posts = [
       },
       {
         type: "paragraph",
-        text: "Chọn bánh cuốn hoặc bánh ướt nóng nếu bạn thích lớp bánh mỏng ăn cùng hành phi. Khi mua cho cả nhà, bạn cũng có thể đặt bánh theo ký."
+        text: `Chọn bánh cuốn hoặc bánh ướt nóng nếu bạn thích lớp bánh mỏng ăn cùng hành phi. Mỗi phần giá ${hotPrice('banh-cuon-uot-nong')}. Khi mua cho cả nhà, bạn cũng có thể đặt bánh theo ký.`
       },
       {
         type: "heading",
@@ -135,7 +143,7 @@ export const posts = [
       },
       {
         type: "paragraph",
-        text: "Bún chả Hà Nội hợp với người thích ăn bún cùng chả nướng và nước chấm riêng."
+        text: `Bún chả Hà Nội giá ${hotPrice('bun-cha-ha-noi')} một phần, có thịt nướng than hoa và nước mắm chua ngọt để riêng.`
       },
       {
         type: "image",
@@ -155,7 +163,11 @@ export const posts = [
       },
       {
         type: "paragraph",
-        text: "Quán có bún mọc chả củ cải trắng và bún mọc sườn non. Nếu bạn đang phân vân giữa hai tô, hãy xem phần so sánh dưới đây."
+        text: `Tô bún mọc chả củ cải trắng giá ${hotPrice('bun-moc-cha-cu-cai-trang')}, có mọc viên và chả lụa. Tô bún mọc sườn non giá ${hotPrice('bun-moc-suon-non')}, có sườn ninh mềm và mọc mộc nhĩ.`
+      },
+      {
+        type: "paragraph",
+        text: `Quán ở ${restaurant.address.short}, mở ${restaurant.openingHoursDisplay} hằng ngày. Bạn có thể xem thực đơn trước khi ghé hoặc gọi ${restaurant.phoneDisplay} để hỏi món mang về.`
       }
     ],
     shortTitle: "Chọn món sáng",

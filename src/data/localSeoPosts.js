@@ -15,7 +15,7 @@ const destinations = {
 
 const dishes = menuGroups.flatMap(group => group.items);
 
-function localPost({ slug, image, action, links, featured = false, ...article }) {
+function localPost({ slug, image, action, links, featured = false, updatedAt = '2026-12-30', ...article }) {
   const dish = dishes.find(item => item.image === `/images/menu/${image}.webp`);
   const small = image === 'bun-cha-ha-noi';
   return {
@@ -26,7 +26,7 @@ function localPost({ slug, image, action, links, featured = false, ...article })
     featured,
     robots: 'index, follow',
     publishedAt: '2026-12-30',
-    updatedAt: '2026-12-30',
+    updatedAt,
     action: destinations[action],
     relatedLinks: links.map(key => ({
       href: destinations[key].href,
@@ -56,19 +56,18 @@ export const localSeoPosts = [
     shortTitle: "Ăn sáng lúc 5 giờ",
     seoTitle: "Quán ăn sáng Long Phước mở từ 5 giờ | Ngọc Dung",
     metaDescription: "Ngọc Dung mở cửa 05:00–10:30 mỗi ngày tại Long Phước, kể cả Chủ nhật. Xem cách hẹn lấy món nếu bạn cần ghé sớm trước giờ đi làm.",
-    excerpt: "Bánh Cuốn Nóng Ngọc Dung bán từ 05:00 đến 10:30 tất cả các ngày trong tuần. Bạn có thể đặt trước 05:00 nếu muốn hẹn giờ lấy món.",
+    excerpt: "Ngọc Dung bán từ 05:00 đến 10:30 hằng ngày, kể cả thứ Bảy và Chủ nhật. Bạn có thể đặt trước 05:00. Hãy chờ quán xác nhận giờ lấy món trước khi ghé.",
     image: "banh-cuon-nong",
     action: "call",
     links: ["contact","menu"],
     blocks: [
       {type: "heading", level: 2, id: "gio-ban-1", text: "Trước 05:00 có lấy được bánh chưa?"},
-      {type: "paragraph", text: "Quán nhận đặt trước 05:00 và bắt đầu bán lúc 05:00. Nếu bạn phải đi làm sớm, hãy nói rõ giờ muốn lấy để quán kiểm tra. Bạn cần đợi quán xác nhận nếu dự định ghé ngay lúc mở cửa."},
+      {type: "paragraph", text: "Quán bắt đầu bán lúc 05:00. Nếu muốn lấy bánh ngay khi quán mở cửa, bạn hãy báo trước tên món, số phần và giờ dự kiến ghé."},
       {type: "heading", level: 2, id: "gio-ban-2", text: "Nếu chỉ có ít phút trên đường đi làm"},
       {type: "paragraph", text: "Chẳng hạn, bạn dự tính đi ngang Lã Xuân Oai lúc 05:20. Thay vì chỉ hỏi “quán có mở không?”, bạn có thể hỏi luôn về món cần lấy."},
       {type: "callout", tone: "tip", text: "Sáng mai khoảng 05:20 mình ghé lấy một phần bánh ướt nóng mang về. Quán chuẩn bị kịp giờ đó không ạ?"},
       {type: "heading", level: 2, id: "gio-ban-3", text: "Thứ Bảy và Chủ nhật bán đến mấy giờ?"},
       {type: "paragraph", text: "Khung giờ cuối tuần vẫn là 05:00–10:30. Nếu gần 10:30 mới đến, bạn nên gọi 0388 506 360 hỏi xem còn món mình muốn ăn trước khi đi."},
-      {type: "paragraph", text: "Địa chỉ quán là 353D Lã Xuân Oai, P. Long Phước, TP.HCM."},
     ],
   }),
   localPost({
@@ -131,9 +130,8 @@ export const localSeoPosts = [
     action: "menu",
     links: ["choose","contact"],
     blocks: [
-      {type: "heading", level: 2, id: "bun-cha-1", text: "Thích mùi thịt nướng, thử gắp từng ít bún"},
-      {type: "paragraph", text: "Bạn có thể bắt đầu bằng một miếng thịt nướng cùng một gắp bún nhỏ. Chấm vừa đủ để cảm nhận cả mùi than hoa lẫn vị chua ngọt của nước mắm."},
-      {type: "paragraph", text: "Nếu thích ăn đậm hơn, hãy cho từng ít bún vào bát nước chấm rồi gắp ăn cùng thịt. Cách này giúp bạn chủ động lượng nước chấm cho mỗi miếng."},
+      {type: "heading", level: 2, id: "bun-cha-1", text: "Chấm bún thế nào cho vừa miệng?"},
+      {type: "paragraph", text: "Thử chấm nhẹ một gắp bún rồi ăn cùng miếng thịt nướng để cảm nhận mùi than hoa. Nếu thích vị đậm hơn, bạn có thể nhúng cả gắp bún vào bát nước mắm chua ngọt."},
       {type: "heading", level: 2, id: "bun-cha-2", text: "Đu đủ ngâm và rau sống ăn lúc nào?"},
       {type: "paragraph", text: "Thử ăn một miếng đu đủ ngâm sau miếng thịt nướng. Độ giòn của đu đủ tạo cảm giác khác hẳn sợi bún mềm. Bạn cũng có thể ăn kèm một ít rau sống với mỗi gắp bún và thịt."},
       {type: "heading", level: 2, id: "bun-cha-3", text: "Buổi sáng muốn ăn bún nhưng thích nước chấm riêng"},
@@ -232,25 +230,27 @@ export const localSeoPosts = [
   }),
   localPost({
     slug: "banh-cuon-mang-ve-la-xuan-oai",
+    updatedAt: "2026-12-31",
     relatedSlugs: ["banh-cuon-thu-duc-mot-phan-co-gi", "an-sang-long-phuoc-tu-5-gio"],
     category: "cam-nang",
     targetDlnStage: "C",
-    title: "Mua bánh cuốn mang về ở Lã Xuân Oai, gọi theo phần thế nào?",
+    title: "Bánh cuốn nóng Lã Xuân Oai: ghé Ngọc Dung ăn sáng từ 5 giờ",
     shortTitle: "Bánh cuốn mang về",
-    seoTitle: "Tìm quán bánh cuốn Quận 9 để mua mang về | Ngọc Dung",
-    metaDescription: "Mua bánh cuốn mang về tại Ngọc Dung, 353D Lã Xuân Oai, Long Phước. Xem cách ghi số phần, chả thêm và giờ ghé lấy để quán xác nhận qua Zalo.",
-    excerpt: "Ở Ngọc Dung, bánh cuốn nóng và bánh ướt nóng đều có giá 30.000đ một phần. Khi mua mang về cho nhiều người, bạn nên tách riêng số phần của từng loại bánh.",
+    seoTitle: "Bánh cuốn nóng Lã Xuân Oai từ 5 giờ sáng | Ngọc Dung",
+    metaDescription: "Ghé Ngọc Dung tại 353D Lã Xuân Oai, Long Phước ăn bánh cuốn nóng 30.000đ/phần. Quán mở 05:00–10:30 hằng ngày, phục vụ tại chỗ và mang về.",
+    excerpt: `Ngọc Dung ở ${restaurant.address.short}, bán ${restaurant.openingHoursDisplay} hằng ngày. Bánh cuốn nóng và bánh ướt nóng đều 30.000đ/phần, có thể ăn tại quán hoặc mua mang về.`,
     image: "banh-cuon-nong",
     action: "zalo",
     links: ["menu","contact"],
     blocks: [
+      {type: "heading", level: 2, id: "phan-banh-cuon", text: "Một phần bánh cuốn nóng 30.000đ có gì?"},
+      {type: "paragraph", text: "Bánh tráng mỏng, rắc hành phi, ăn cùng chả lụa, nem rán và rau sống. Bạn có thể chọn bánh ướt nóng cùng giá hoặc gọi thêm chả 3.000đ/miếng."},
       {type: "heading", level: 2, id: "dat-mon-1", text: "Gọi hai loại bánh trong cùng một lần"},
       {type: "paragraph", text: "Bạn mua cho ba người, trong đó hai người ăn bánh cuốn và một người ăn bánh ướt. Nếu chỉ nhắn “ba phần bánh”, quán chưa biết cần chuẩn bị mỗi loại bao nhiêu. Bạn có thể nhắn như sau."},
       {type: "callout", tone: "tip", text: "Chào quán, mình lấy hai phần bánh cuốn nóng và một phần bánh ướt nóng mang về. Cho mình thêm một miếng chả vào phần bánh ướt. Mình muốn ghé lúc 07:15, quán xác nhận giúp mình nhé."},
       {type: "paragraph", text: "Ba phần bánh hết 90.000đ. Thêm một miếng chả 3.000đ, tổng tiền món trong ví dụ là 93.000đ."},
       {type: "heading", level: 2, id: "dat-mon-2", text: "Kiểm tra điểm lấy bánh trước khi đi"},
-      {type: "paragraph", text: "Nếu bạn tìm “quán bánh cuốn Quận 9” trên điện thoại, hãy kiểm tra cả tên Ngọc Dung và số nhà 353D trên đường Lã Xuân Oai, P. Long Phước, TP.HCM."},
-      {type: "paragraph", text: "Bạn có thể nhắn Zalo hoặc gọi 0388 506 360. Giờ 07:15 ở trên là giờ khách đề nghị. Hãy chờ quán xác nhận trước khi ghé."},
+      {type: "paragraph", text: `Nếu ghé lần đầu, xem địa chỉ ở trang Liên hệ. Bạn có thể nhắn Zalo hoặc gọi ${restaurant.phoneDisplay} để báo số phần. Giờ 07:15 trong ví dụ là giờ khách muốn lấy món. Hãy chờ quán xác nhận trước khi ghé.`},
     ],
   }),
   localPost({
